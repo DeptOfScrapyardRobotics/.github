@@ -6,4 +6,4 @@ into the ecosystem to utilize embedded Linux platforms narrows the gap and creat
 the rewarding joy and satisfaction of programming more than just websites and CLI commands, but also being able to drive
 real life electronic components to make your project come to life!
 
-ScrapyardIO is accessible, very powerful and allows you to extend your capabilities in ways you never thought possible!
+ScrapyardIO is accessible, very powerful and allows you to extend your capabilities in ways you never thought possible![README.md](../../../../../../../../../Volumes/ProjectSaturnStudios/Development/Zephir/linuxsystem/README.md)
